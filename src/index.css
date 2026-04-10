@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  /* 1. This turns on smooth scrolling globally */
+  scroll-behavior: smooth; 
+
+  /* 2. This prevents your fixed navbar from covering the section titles! */
+  scroll-padding-top: 5rem; 
+}
