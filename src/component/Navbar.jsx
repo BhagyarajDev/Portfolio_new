@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const Navbar = () => (
   <nav className="fixed top-0 w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
@@ -7,10 +7,19 @@ const Navbar = () => (
         Bhagyaraj.dev
       </h2>
       <div className="space-x-8 hidden md:flex text-sm font-medium">
-        <a href="#home" className="hover:text-cyan-400 transition">Home</a>
-        <a href="#services" className="hover:text-cyan-400 transition">Services</a>
-        <a href="#projects" className="hover:text-cyan-400 transition">Projects</a>
-        <a href="#skills" className="hover:text-cyan-400 transition">Skills</a>
+        <a href="#home" className="hover:text-cyan-400 transition">
+          Home
+        </a>
+
+        <a href="#skills" className="hover:text-cyan-400 transition">
+          Skills
+        </a>
+        <a href="#projects" className="hover:text-cyan-400 transition">
+          Projects
+        </a>
+        <a href="#services" className="hover:text-cyan-400 transition">
+          Services
+        </a>
       </div>
     </div>
   </nav>
